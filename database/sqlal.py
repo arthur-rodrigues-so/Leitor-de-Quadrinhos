@@ -138,7 +138,7 @@ class DatabaseGerenciador:
             nova_capa_permanente = None
 
             
-            processar_arquivamento_fisico(quadrinho_id, caminho_capa, caminho_pasta)
+            nova_capa_permanente = processar_arquivamento_fisico(quadrinho_id, caminho_capa, caminho_pasta)
 
             quadrinho.arquivado = True
             quadrinho.lido = True
