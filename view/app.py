@@ -238,20 +238,20 @@ class ComicManagerApp(QMainWindow):
         lay_f.addSpacing(4)
 
         # Filtro de Ano
-        criar_secao(lay_f, "ANO")
+        # criar_secao(lay_f, "ANO")
         linha_ano = QHBoxLayout()
-        linha_ano.setContentsMargins(0, 0, 0, 0)
-        linha_ano.setSpacing(8)
+        # linha_ano.setContentsMargins(0, 0, 0, 0)
+        # linha_ano.setSpacing(8)
         self.entry_ano_de = LineEditTecla()
-        self.entry_ano_de.setPlaceholderText("De")
-        estilo_entry(self.entry_ano_de)
+        # self.entry_ano_de.setPlaceholderText("De")
+        # estilo_entry(self.entry_ano_de)
         self.entry_ano_ate = LineEditTecla()
-        self.entry_ano_ate.setPlaceholderText("Até")
-        estilo_entry(self.entry_ano_ate)
-        linha_ano.addWidget(self.entry_ano_de, 1)
-        linha_ano.addWidget(self.entry_ano_ate, 1)
-        lay_f.addLayout(linha_ano)
-        lay_f.addSpacing(4)
+        # self.entry_ano_ate.setPlaceholderText("Até")
+        # estilo_entry(self.entry_ano_ate)
+        # linha_ano.addWidget(self.entry_ano_de, 1)
+        # linha_ano.addWidget(self.entry_ano_ate, 1)
+        # lay_f.addLayout(linha_ano)
+        # lay_f.addSpacing(4)
 
         # Switch TAGS
         self.switch_sem_tags = ToggleSwitch("Apenas Sem Tags")
@@ -323,17 +323,6 @@ class ComicManagerApp(QMainWindow):
 
         side.addWidget(card_tags, 1)
         side.addSpacing(10)
-
-        # Botão Filtrar fixo na base
-        btn_aplicar = QPushButton("Aplicar Filtros")
-        btn_aplicar.setFixedHeight(38)
-        btn_aplicar.setFont(f_bold)
-        btn_aplicar.setCursor(Qt.CursorShape.PointingHandCursor)
-        btn_aplicar.setStyleSheet(qss_botao(ACCENT, ACCENT_HOV, "#ffffff", raio=RADIUS))
-        btn_aplicar.clicked.connect(lambda: self.resetar_e_filtrar())
-        side.addSpacing(4)
-        side.addWidget(btn_aplicar)
-        side.addSpacing(16)
 
         raiz.addWidget(self.sidebar_frame)
 
