@@ -277,6 +277,8 @@ class DatabaseGerenciador:
                 query = query.filter(and_(Quadrinho.lido == False, Quadrinho.arquivado == False, Quadrinho.pagina_atual > 0))
             elif filtro_leitura == "LIDOS":
                 query = query.filter(Quadrinho.lido == True)
+            elif filtro_leitura == "LER":
+                query = query.filter(and_(Quadrinho.lido == False, Quadrinho.arquivado == False, Quadrinho.pagina_atual == 0))
 
             # FILTROS DE TAGS DINAMICAS
             if apenas_sem_tags:

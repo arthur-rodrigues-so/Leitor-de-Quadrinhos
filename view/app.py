@@ -200,7 +200,7 @@ class ComicManagerApp(QMainWindow):
         side.addWidget(lbl_marca)
         side.addSpacing(12)
 
-        btn_scan = QPushButton("🔄  Sincronizar Pastas")
+        btn_scan = QPushButton("Sincronizar Pastas")
         btn_scan.setFixedHeight(34)
         btn_scan.setFont(f_bold)
         btn_scan.setCursor(Qt.CursorShape.PointingHandCursor)
@@ -210,7 +210,7 @@ class ComicManagerApp(QMainWindow):
         side.addSpacing(10)
 
         self.entry_busca = LineEditTecla()
-        self.entry_busca.setPlaceholderText("🔍  Buscar título...")
+        self.entry_busca.setPlaceholderText("Buscar título...")
         estilo_entry(self.entry_busca, 34)
         self.entry_busca.tecla_solta.connect(self.digitar)       # <KeyRelease>
         self.entry_busca.textEdited.connect(self.digitar)        # colar/recortar com o mouse
@@ -225,7 +225,7 @@ class ComicManagerApp(QMainWindow):
 
         # Status de leitura
         criar_secao(lay_f, "STATUS DE LEITURA", topo=12)
-        self.seg_leitura = SegmentedButton(["TODOS", "LENDO", "LIDOS"], command=self.mudar_filtro_leitura)
+        self.seg_leitura = SegmentedButton(["TODOS", "LER", "LENDO", "LIDOS"], command=self.mudar_filtro_leitura)
         self.seg_leitura.set("TODOS")
         lay_f.addWidget(self.seg_leitura)
         lay_f.addSpacing(4)
